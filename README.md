@@ -2,7 +2,7 @@ A SIMPLE VEHICLE PHYSICS SIMULATION
 
 Simple Steps to RUN:
 
-1. Download all three files - VPHYICS files
+1. Download all three files - VPhysics files
 
 2. Open any online HTML,CSS,JS compiler
 
